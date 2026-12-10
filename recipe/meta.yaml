@@ -1,15 +1,15 @@
 {% set name = "sphinx-lint" %}
 {% set import = "sphinxlint" %}
 {% set entrypoint = "sphinx-lint" %}
-{% set version = "1.0.2" %}
-{% set sha256 = "4e7fc12f44f750b0006eaad237d7db9b1d8aba92adda9c838af891654b371d35" %}
+{% set version = "1.1.0" %}
+{% set sha256 = "20447e71e1fe647d3d2f36b95bdf9877336e1f1749ff70e58fc5c2ec7b2c5018" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0]|lower }}/{{ name|lower }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0]|lower }}/{{ name|lower }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
